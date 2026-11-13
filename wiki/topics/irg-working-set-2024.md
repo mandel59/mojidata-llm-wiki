@@ -1,15 +1,16 @@
 ---
 type: Topic
 title: IRG Working Set 2024
-description: IRG Working Set 2024 Version 5.0 review と production schedule に関する論点。
+description: IRG Working Set 2024 Version 5.0からVersion 6.0へのreviewとproduction scheduleに関する論点。
 slug: irg-working-set-2024
 bodies: [IRG]
-documents: ["irg-n2702", "irg-n2765", "irg-n2887", "irg-n2888", "irg-n2909", "irg-n2910", "irg-n2932", "irg-n2933", "irg-n2935", "irg-n2936", "irg-n2938", "irg-n2939", "irg-n2942", "irg-n2945", "wg2-n5353", "irg-n2939r", "irg-n2941", "irg-n2979", "irg-n2980", "irg-n2943", "irg-n131", "irg-n2946", "irg-n250", "irg-n315", "irg-n321", "irg-n360", "irg-n391"]
+documents: [irg-n2702, irg-n2765, irg-n2887, irg-n2888, irg-n2909, irg-n2910, irg-n2932, irg-n2933, irg-n2935, irg-n2936, irg-n2938, irg-n2939, irg-n2942, irg-n2945, wg2-n5353, irg-n2939r, irg-n2941, irg-n2979, irg-n2980, irg-n2943, irg-n131, irg-n2946, irg-n250, irg-n315, irg-n321, irg-n360, irg-n391, irg-n2982]
 status: active
 tags: [irg, working-set, cjk, ws2024]
 timestamp: 2026-07-06T21:31:45+09:00
 topics: ["early-irg-history"]
 events: ["irg-67-ws2024-version6-review-schedule", "wg2-31-extension-a-repertoire-and-bmp-consultation"]
+meetings: [irg-meeting-68]
 ---
 
 # IRG Working Set 2024
@@ -69,6 +70,12 @@ Meeting \#67 agenda は、`CJK Unified Ideographs Components-B` に入る 11 ide
 
 [M67.05](../events/irg-67-ws2024-version6-review-schedule.md)は N2979（Version 6.0）を2026-12-25、N2980（consolidated comments）を2027-02-26に release する予定を定めた。作成への合意と、文書本文の公開・review 完了を区別する。
 
+### IRG \#68 agendaへの接続
+
+[N2982](../documents/irg-n2982.md) §5はVersion 6.0を火曜・水曜のreview対象とする。§5.3のsource別glyph更新予定とfont提出の記録は同文書の要約へ。会合の入口は [IRG \#68](../meetings/irg/irg-meeting-68.md)。
+
+<!-- editorial: 2026-11-13の再取得でN2979 / N2980はHTTP 404。本文公開後にVersion 6.0の候補・glyph・attributesを確認する。 -->
+
 ### 初期 IRG との接続
 
 [N131](../documents/irg-n131.md) V5–V6 は候補ごとの根拠、MRF data、draft、複数回の review、WG2 送付を工程化した。[初期 IRG 議論](early-irg-history.md)では現在の ORT / responses cycle と比較し、同一の手続が1994年から存在したとは扱わない。
@@ -99,6 +106,8 @@ Meeting \#67 agenda は、`CJK Unified Ideographs Components-B` に入る 11 ide
 - [Han Ideographic Scripts](../families/han-ideographic-scripts.md)
 
 ## 出典
+
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
 
 - `irg-n2938` - <https://www.unicode.org/irg/docs/n2938-MacaoSARActivityReport.pdf>
 - `irg-n2939` - <https://www.unicode.org/irg/docs/n2939-TCAActivityReport.pdf>

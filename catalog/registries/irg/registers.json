@@ -1,8 +1,11 @@
 {
   "derived_document_count": 3,
   "document_count": 3052,
-  "last_sync_latest_only": true,
-  "last_sync_register_document_count": 20,
+  "last_sync_latest_only": false,
+  "last_sync_register_document_count": 250,
+  "last_sync_register_urls": [
+    "https://www.unicode.org/irg/Register-2751.html"
+  ],
   "latest_only": false,
   "name": "IRG Document Register",
   "registers": [
@@ -53,6 +56,10 @@
     {
       "document_count": 250,
       "url": "https://www.unicode.org/irg/Register-2501.html"
+    },
+    {
+      "document_count": 250,
+      "url": "https://www.unicode.org/irg/Register-2751.html"
     }
   ],
   "registry": "irg"

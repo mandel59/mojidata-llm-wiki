@@ -4,6 +4,8 @@ UTC、WG2、IRG の会合単位の要約を置く。
 
 ## 一覧
 
+- [IRG Meeting \#68](irg/irg-meeting-68.md) - 2027-03-15/19のWebex会合予定。First Call・agenda・前回action itemsのfollow-up。
+
 - [IRG Meeting \#4](irg/irg-meeting-4.md) - 1995年、components 定義と既存合意の変更。
 - [IRG Meeting \#5](irg/irg-meeting-5.md) - 1995年、優先順位と work program。
 - [IRG Meeting \#6](irg/irg-meeting-6.md) - 1996年、構成記法・component 選択条件。

@@ -5,9 +5,9 @@ description: "IRG #67 が WS2024 Version 6.0 の生成と ORT review の日程�
 slug: "irg-67-ws2024-version6-review-schedule"
 date: "2026-10-15"
 bodies: ["IRG"]
-documents: ["irg-n2946"]
+documents: [irg-n2946, irg-n2982]
 topics: ["early-irg-history", "irg-working-set-2024"]
-meetings: ["irg-meeting-67"]
+meetings: [irg-meeting-67, irg-meeting-68]
 people: ["irg", "wg2"]
 status: "adopted"
 tags: ["event", "irg", "review"]
@@ -42,9 +42,13 @@ M67.06 は次期 working set の準備を China (4000)、TCA (2000)、ROK (200)�
 
 ## 関連ページ
 
+- [IRG \#68](../meetings/irg/irg-meeting-68.md) / [N2982 agenda](../documents/irg-n2982.md) - 次会合のfollow-up入口。
+
 - [IRG Working Set 2024](../topics/irg-working-set-2024.md)
 - [初期 IRG 議論](../topics/early-irg-history.md)
 
 ## 出典
+
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
 
 - `irg-n2946` - <https://www.unicode.org/irg/docs/n2946-Recommendations.pdf>（registry date: 2026-10-15）

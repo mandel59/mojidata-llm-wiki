@@ -2,6 +2,13 @@
 
 このファイルは OKF bundle の作業ログです。新しい日付を上に置き、各日付の下に flat list で entries を追記します。
 
+## 2026-11-13
+
+- **Catalog** - UTC / WG2 / IRG / PRIの最新registerを再取得し、続けてIRG Register-2751を指定同期。IRG N2978 / N2981 / N2982の日付を2026-10-20 / 2026-10-22 / 2026-11-10へ更新し、250行のregister_urlを固定archiveへ移した。IRG全3052件と過去revisionを保持した。
+- **Digest** - [IRG N2978](documents/irg-n2978.md)、[N2981](documents/irg-n2981.md)、[N2982](documents/irg-n2982.md)、[N3009](documents/irg-n3009.md)を追加。[IRG Meeting \#68](meetings/irg/irg-meeting-68.md)を作成し、UCV / NUCV、WS2024、horizontal extensions、source / glyph、会議運営、提出者・組織・既存eventsへ接続した。
+- **Source status** - N3009はRegistryでunposted / URL空欄のままだが、N2982 §9.1のリンクから3ページの公開PDFを取得できた。掲載状態の不一致を本文に記録し、U+31D74 / U+28DB3と条件付きmetadata変更を画像で照合した。First Callとagendaの実施日・終了時刻の違いも保持した。
+- **Follow-up** - N2981 / N2982とN3009の本文取得待ちノート、U+3097Cのgroup disposition未確認ノートを解消。N2979 / N2980 / N3002〜N3005は2026-11-13の再取得でHTTP 404であり、残る確認先を近接ノートに記録した。
+
 ## 2026-11-12
 
 - **Catalog** - UTC / WG2 / IRG / PRI の最新registerを再取得。UTCに `L2/26-274` を追加。WG2の `N5352` のsource表記と `N5370` の公開・表題・source・日付・URLを更新。IRGの `N3001` の日付を更新し、未公開予約枠 `N3011`〜`N3020` を追加。既存entryは全件保持し、PRIの目録差分はなかった。

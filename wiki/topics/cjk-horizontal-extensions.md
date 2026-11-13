@@ -4,13 +4,13 @@ title: CJK Horizontal Extensions
 description: 既存 CJK Unified Ideographs に JMJ / G / UK / U / V source data を追加する horizontal extension 提案。
 slug: cjk-horizontal-extensions
 bodies: [IRG, WG2, UTC]
-documents: [wg2-n5221, irg-n2721, irg-n2722, irg-n2369r, utc-l2-24-012, irg-n2909, irg-n2923r, irg-n2929, irg-n2929r, irg-n2935, irg-n2936, irg-n2945, irg-n2960, utc-l2-26-147, irg-n2970, irg-n2972, pri-546, irg-n2939r, irg-n2943, irg-n2983, irg-n2984, irg-n2987, irg-n2929r2, irg-n2972r, irg-n080, irg-n131, irg-n2946, utc-l2-26-238, utc-l2-26-274]
+documents: [wg2-n5221, irg-n2721, irg-n2722, irg-n2369r, utc-l2-24-012, irg-n2909, irg-n2923r, irg-n2929, irg-n2929r, irg-n2935, irg-n2936, irg-n2945, irg-n2960, utc-l2-26-147, irg-n2970, irg-n2972, pri-546, irg-n2939r, irg-n2943, irg-n2983, irg-n2984, irg-n2987, irg-n2929r2, irg-n2972r, irg-n080, irg-n131, irg-n2946, utc-l2-26-238, utc-l2-26-274, irg-n2982]
 topics: [irg-disunified-ideographs, jmj-horizontal-extension-review-path, uax45-u-source-ideographs, irg-source-data-and-representative-glyphs, unihan-data-format-and-property-syntax, ideographic-variation-database, early-irg-history]
 status: active
 tags: [irg, cjk, horizontal-extension, source-data]
 events: [ivd-2026-08-03-moji-joho-registration, irg-67-tca-u2403d-source-replacement, irg-2-extension-terminology-and-v-column, irg-67-horizontal-extension-dispositions]
 timestamp: "2026-10-10T00:00:00+09:00"
-meetings: [irg-meeting-67, utc-meeting-189]
+meetings: [irg-meeting-67, utc-meeting-189, irg-meeting-68]
 ---
 
 # CJK Horizontal Extensions
@@ -110,6 +110,10 @@ U+2EA07 の問題は [IRG N2983](../documents/irg-n2983.md) に分けられ、so
 
 [CJK & Unihan 勧告](../documents/utc-l2-26-238.md) §13〜16 は IRG \#67 の G 9,178 / T 700 / UK 2 / U 74文字の horizontal extensions を Unicode 19.0向けに受け入れる案。IRG段階の勧告を、UTC採択・正式データ反映と読み替えない。
 
+## IRG \#68 agendaへの接続
+
+[N2982](../documents/irg-n2982.md) §4はIRG \#67の受入勧告後のCurrent Status、§8はVietnam案とUTCの66文字案を掲載する。Unicode 19.0 Alpha Reviewへの反映見込みと継続reviewの読み取りは同文書の要約へ。
+
 ## 関連文書
 
 - [L2/26-274 / IRG N3001](../documents/utc-l2-26-274.md) - 2026年11月の66文字案。
@@ -163,6 +167,8 @@ U+2EA07 の問題は [IRG N2983](../documents/irg-n2983.md) に分けられ、so
 - [UTC](../people/utc.md)
 
 ## 出典
+
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
 
 - `utc-l2-26-274` / `irg-n3001` - <https://www.unicode.org/L2/L2026/26274-irgn3001-unicodehorizontalextension.pdf> / <https://www.unicode.org/irg/docs/n3001-UnicodeHorizontalExtension.pdf>（両registry date: 2026-11-10）
 

@@ -17,6 +17,8 @@ okf_version: "0.1"
 
 ## Current Focus
 
+- [IRG Meeting \#68](meetings/irg/irg-meeting-68.md) - Webex開催案内、UCV / NUCV review、WS2024 Version 6.0、T-source修正案への入口。
+
 - [U-source horizontal extension 66文字案](documents/utc-l2-26-274.md) - 2026-11-10提出。添付data、unification の根拠、74文字案との関係を追う。
 
 - [UTC Meeting \#189](meetings/utc/utc-meeting-189.md) - 改訂ESR / RMG、SEI report、PRI終了を反映。Unicode 19.0計画と会合の採択確認を分けて追う。

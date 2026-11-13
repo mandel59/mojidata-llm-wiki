@@ -4,9 +4,9 @@ title: IRG Working Process and Liaison
 description: IRG の手続、SC 2 に対する位置づけ、会議運営、外部団体との連携。
 slug: irg-working-process-and-liaison
 bodies: [IRG, SC2]
-documents: [irg-n2850r, irg-n2938, irg-n2940, irg-n2966, irg-n2967, irg-n2971, irg-n2973, irg-n2935, irg-n002, irg-n003, irg-n034, irg-n131, irg-n2946, irg-n189, irg-n250, utc-l2-26-263]
+documents: [irg-n2850r, irg-n2938, irg-n2940, irg-n2966, irg-n2967, irg-n2971, irg-n2973, irg-n2935, irg-n002, irg-n003, irg-n034, irg-n131, irg-n2946, irg-n189, irg-n250, utc-l2-26-263, irg-n2981, irg-n2982]
 topics: [irg-indexing-rules, irg-urgently-needed-ideographs, early-irg-history]
-meetings: [irg-meeting-67, utc-meeting-189]
+meetings: [irg-meeting-67, utc-meeting-189, irg-meeting-68]
 status: active
 tags: [irg, process, liaison]
 events: [sc2-1993-irg-establishment, irg-1-users-guide-and-annex-forwarding, irg-4-officer-role-restriction-withdrawal]
@@ -54,6 +54,10 @@ IRG の提出・審査手順と会合運営を扱う。技術的な文字判断�
 
 [L2/26-263 / SC 2 N5073](../documents/utc-l2-26-263.md) の index.pdf は20 bodiesの回答と、6 bodiesがコメントありと回答したことを示す。Yes / No は承認の賛否ではない。JVG / NBVG / IAVG、MAのscope、AGとしてのIRG等への意見を、draftとその成立結果に分けて追う。
 
+## 第68回の開催案内
+
+[IRG N2981](../documents/irg-n2981.md) が参加登録・文書提出の期限、[IRG N2982](../documents/irg-n2982.md) が会合運営と議題を示す。[IRG \#68](../meetings/irg/irg-meeting-68.md) から関係資料へ辿れる。
+
 ## 関連文書
 
 - [IRG N2935](../documents/irg-n2935.md) - IRG Meeting \#67 Schedule & Agenda。
@@ -72,6 +76,9 @@ IRG の提出・審査手順と会合運営を扱う。技術的な文字判断�
 - [IRG Urgently Needed Ideographs](irg-urgently-needed-ideographs.md)
 
 ## 出典
+
+- `irg-n2981` - <https://www.unicode.org/irg/docs/n2981-FirstCallIRG68.pdf>（registry date: 2026-10-22）
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
 
 - `irg-n2850r` - <https://www.unicode.org/irg/docs/n2850r-PPv18d2.html>
 - `irg-n2966` - <https://www.unicode.org/irg/docs/n2966-SC2N5065.pdf>

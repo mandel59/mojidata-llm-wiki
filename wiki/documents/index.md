@@ -379,8 +379,12 @@
 
 ### 2026
 
+- [IRG N2982](irg-n2982.md) - 2026-11-10版の第68回IRG会合agenda。WS2024 Version 6.0、前回follow-up、V / U horizontal extensionsを束ねる。
+- [IRG N3009](irg-n3009.md) - Lin AnningがU+31D74 / U+28DB3のT-source glyph修正と、U+31D74のstroke metadata変更を求める。
 - [IRG N3008](irg-n3008.md) - GB/T 16500-1998「信息交换用汉字编码字符集 第七辅助集」の原資料。3,778文字の既存規格を2026-10-30にIRG Registryへ再掲。
 - [IRG N3007](irg-n3007.md) - GB/T 15564-1995「图文电视广播用汉字编码字符集 香港子集」の原資料。111文字の既存規格を2026-10-30にIRG Registryへ再掲。
+- [IRG N2981](irg-n2981.md) - 第68回IRG会合のWebex開催、2027-02-19の参加登録・文書提出期限を告知するFirst Call。
+- [IRG N2978](irg-n2978.md) - Oct/20/2026版のUCV / NUCV summary・詳細一覧。第68回IRG会合に向けたexpert reviewの参照資料。
 - [IRG N2946](irg-n2946.md) - IRG \#67 の正式勧告。WS2024 次版、horizontal extensions、source / glyph の disposition。
 - [IRG N2935](irg-n2935.md) - IRG Meeting \#67 schedule and agenda。
 - [IRG N2989](irg-n2989.md) - UK が IRG N2918 の U+3062B / U+30C68 reference glyph changes へ条件付きで異議なしと回答する。

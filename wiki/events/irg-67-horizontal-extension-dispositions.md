@@ -5,9 +5,9 @@ description: "IRG #67 が4 body の horizontal extension へ受入勧告を行�
 slug: "irg-67-horizontal-extension-dispositions"
 date: "2026-10-15"
 bodies: ["IRG"]
-documents: ["irg-n2946", "irg-n2929r2", "irg-n2972r", "irg-n2960", "irg-n2961r3", "irg-n2970"]
+documents: [irg-n2946, irg-n2929r2, irg-n2972r, irg-n2960, irg-n2961r3, irg-n2970, irg-n2982]
 topics: ["early-irg-history", "cjk-horizontal-extensions", "irg-source-data-and-representative-glyphs"]
-meetings: ["irg-meeting-67"]
+meetings: [irg-meeting-67, irg-meeting-68]
 people: ["irg", "wg2"]
 status: "adopted"
 tags: ["event", "irg", "review"]
@@ -36,10 +36,14 @@ M67.12 は Vietnam 案の glyph と code chart 抜粋を並べる ORT review 方
 
 ## 関連ページ
 
+- [IRG \#68](../meetings/irg/irg-meeting-68.md) / [N2982 agenda](../documents/irg-n2982.md) - 次会合のfollow-up入口。
+
 - [CJK Horizontal Extensions](../topics/cjk-horizontal-extensions.md)
 - [IRG \#67](../meetings/irg/irg-meeting-67.md)
 
 ## 出典
+
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
 
 - `irg-n2946` - <https://www.unicode.org/irg/docs/n2946-Recommendations.pdf>（registry date: 2026-10-15）
 - `irg-n2929r2` - <https://www.unicode.org/irg/docs/n2929r2-ChinaHorizontalExtension.pdf>（registry date: 2026-10-12）
