@@ -12,6 +12,7 @@ people: ["irg", "wg2"]
 status: "adopted"
 tags: ["event", "irg", "review"]
 timestamp: "2026-10-16T00:00:00+09:00"
+events: [utc-189-cjk-horizontal-extensions]
 ---
 
 # IRG \#67 horizontal extension dispositions
@@ -33,6 +34,8 @@ M67.12 は Vietnam 案の glyph と code chart 抜粋を並べる ORT review 方
 ## 影響範囲
 
 [1994年の horizontal supplementation 定義](irg-2-extension-terminology-and-v-column.md)と比較できる。2026年の課題は、新たな column の設置だけでなく、既存文字と大量 source references / glyphs の対応をどう review するかにも及ぶ。
+
+勧告後の [UTC の採択](utc-189-cjk-horizontal-extensions.md) は Unicode 19.0 の段階を記録する。
 
 ## 関連ページ
 

@@ -5,13 +5,13 @@ description: Soso language 用 KORE SEBELI / Wakara script の Unicode encoding 
 slug: kore-sebeli-script
 aliases: [Koré Sébèli, Wakara]
 bodies: [UTC]
-documents: [utc-l2-20-180, utc-l2-21-209, utc-l2-22-073, utc-l2-22-222, utc-l2-23-203, utc-l2-24-246, utc-l2-26-050r, utc-l2-26-132, utc-l2-26-132r, utc-l2-26-239]
+documents: [utc-l2-20-180, utc-l2-21-209, utc-l2-22-073, utc-l2-22-222, utc-l2-23-203, utc-l2-24-246, utc-l2-26-050r, utc-l2-26-132, utc-l2-26-132r, utc-l2-26-239, utc-l2-26-232]
 topics: [script-encoding-pipeline]
 meetings: [utc-meeting-188, utc-meeting-189]
-status: proposed
+status: provisional
 tags: [script, proposal, kore-sebeli, soso, guinea]
 timestamp: "2026-07-09T00:00:00+09:00"
-events: [sew-189-script-provisional-assignment-recommendations]
+events: [sew-189-script-provisional-assignment-recommendations, utc-189-script-provisional-assignments]
 ---
 
 # KORE SEBELI Script
@@ -61,6 +61,8 @@ proposal は Soso language community、teachers / students、syllabary、handwri
 ## UTC \#189 に向けた改訂
 
 [L2/26-132R](../documents/utc-l2-26-132.md) は2026-10-23登録の Version 13。character names を整理したが、表紙93 / 本文91の記述は残る。legal clearance 再確認と93文字の provisional assignment 勧告は [SEW event](../events/sew-189-script-provisional-assignment-recommendations.md) に集約する。
+
+189-C37 による暫定割当は [UTC の決定](../events/utc-189-script-provisional-assignments.md) を参照。
 
 ## 関連文書
 

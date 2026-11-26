@@ -4,13 +4,13 @@ title: Emoji Interoperability and Intake
 description: "UTC #187 ESR report を入口にした emoji interoperability、inclusion criteria、CLDR keyword intake。"
 slug: emoji-interoperability-and-intake
 bodies: [UTC]
-documents: [utc-l2-25-230r, utc-l2-25-254, utc-l2-26-008r, utc-l2-26-048, utc-l2-26-092, utc-l2-26-093, utc-l2-26-098, utc-l2-26-104, utc-l2-26-156r, utc-l2-26-237, utc-l2-26-235, pri-560]
+documents: [utc-l2-25-230r, utc-l2-25-254, utc-l2-26-008r, utc-l2-26-048, utc-l2-26-092, utc-l2-26-093, utc-l2-26-098, utc-l2-26-104, utc-l2-26-156r, utc-l2-26-237, utc-l2-26-235, pri-560, utc-l2-26-232]
 topics: [emoji-repertoire-proposals, unicode-18-change-sources]
 meetings: [utc-meeting-187, utc-meeting-189]
 status: active
 tags: [emoji, interoperability, cldr, uts51, intake]
 timestamp: "2026-11-03T00:00:00+09:00"
-events: [esr-189-four-characters-directional-zwj-recommendations]
+events: [esr-189-four-characters-directional-zwj-recommendations, utc-189-emoji-19-repertoire]
 ---
 
 # Emoji Interoperability and Intake
@@ -61,6 +61,8 @@ Emoji 19.0 の review は 2026-04-02 に始まり、submissions は 2026-07-31 �
 ### 表現形式と縦書きの後続review
 
 [ESR勧告 event](../events/esr-189-four-characters-directional-zwj-recommendations.md) は、emoji件数と新規コードポイントの数を分ける例となる。[PRI \#560](../documents/pri-560.md) の最新draftはemojiとして表示する際の縦書きorientationを扱う。repertoire選定とrendering guidanceは別の変更である。
+
+Unicode 19.0 向けの会合決定は [UTC の emoji 採択](../events/utc-189-emoji-19-repertoire.md) を参照。
 
 ## 関連文書
 

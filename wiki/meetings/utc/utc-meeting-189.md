@@ -1,28 +1,26 @@
 ---
 type: Meeting
 title: "UTC Meeting #189"
-description: "2026-10-26〜28、Nancy / onlineのUTC #189資料。改訂WG reports・SEI報告・PRI終了を束ね、未公開minutesの採択確認と分ける。"
+description: "2026-10-26〜28のUTC #189。公開議事録草案に基づきUnicode 19.0の工程・文字、仕様、CJKの決定を辿る。"
 slug: utc-meeting-189
 body: UTC
 bodies: [UTC]
 meeting: 189
 date: 2026-10-26/28
 location: Nancy, France / online
-documents: [utc-l2-26-231, utc-l2-26-232, utc-l2-26-233, utc-l2-26-234, utc-l2-26-235, utc-l2-26-236, utc-l2-26-237, utc-l2-26-238, utc-l2-26-239, utc-l2-26-240, utc-l2-26-241, utc-l2-26-260, utc-l2-26-261, utc-l2-26-262, utc-l2-26-263, utc-l2-26-237r, utc-l2-26-241r, utc-l2-26-242, utc-l2-26-226, pri-523, pri-555, pri-556, pri-561]
-topics: [unicode-release-coordination-and-publication, script-encoding-pipeline, unicode-properties-and-algorithms, unihan-database-maintenance, emoji-repertoire-proposals, irg-working-process-and-liaison]
-events: [sew-189-script-provisional-assignment-recommendations, esr-189-four-characters-directional-zwj-recommendations, utc-189-pri-523-555-556-review-closures]
-status: awaiting-minutes
+documents: [utc-l2-26-231, utc-l2-26-232, utc-l2-26-233, utc-l2-26-234, utc-l2-26-235, utc-l2-26-236, utc-l2-26-237, utc-l2-26-238, utc-l2-26-239, utc-l2-26-240, utc-l2-26-241, utc-l2-26-260, utc-l2-26-261, utc-l2-26-262, utc-l2-26-263, utc-l2-26-237r, utc-l2-26-241r, utc-l2-26-242, utc-l2-26-226, pri-523, pri-555, pri-556, pri-561, pri-562, pri-563]
+topics: [unicode-release-coordination-and-publication, script-encoding-pipeline, unicode-properties-and-algorithms, unihan-database-maintenance, emoji-repertoire-proposals, irg-working-process-and-liaison, cjk-horizontal-extensions, unicode-set-notation]
+events: [sew-189-script-provisional-assignment-recommendations, esr-189-four-characters-directional-zwj-recommendations, utc-189-pri-523-555-556-review-closures, utc-189-unicode-19-plan-and-repertoire, utc-189-script-provisional-assignments, utc-189-emoji-19-repertoire, utc-189-cjk-horizontal-extensions, utc-189-finite-automata-approval, utc-189-uts61-publication-approval]
+status: completed
 tags: [meeting, utc, unicode-19]
-timestamp: "2026-11-03T00:00:00+09:00"
+timestamp: "2026-11-26T00:00:00+09:00"
 ---
 
 # UTC Meeting \#189
 
 ## 概要
 
-UTC \#189の会期は2026-10-26〜28、Nancy, Franceとonline。公開agendaと、10月27日に改訂されたWG reports、SEI liaison reportを入口にする。2026-11-03のcatalogでもminutesは未公開であり、以下のWG勧告はUTCの採択結果とは分ける。
-
-[Agenda L2/26-231](../../documents/utc-l2-26-231.md) と各 Working Group report を入口に、Unicode 19.0 の repertoire・property・release plan、ISO/IEC 10646 の進行を追う。
+UTC \#189は2026-10-26〜28、Atelier national de recherche typographique の協力で Nancy, France と online で開催された。[議事録草案 L2/26-232](../../documents/utc-l2-26-232.md) は2026-11-12改訂、2026-11-23登録。会合の numbered decisions と action items を記録する。[Agenda L2/26-231](../../documents/utc-l2-26-231.md) と各 Working Group report は審議の入口となる。
 
 ## 主要議題
 
@@ -37,18 +35,17 @@ UTC \#189の会期は2026-10-26〜28、Nancy, Franceとonline。公開agendaと�
 
 ## 決定事項
 
-WG reports の Consensus / Action Item 文案や SEW-189 番号は、UTC の numbered decisions とは異なる。
-
-<!-- editorial:
-2026-11-03のcatalogでもL2/26-232 minutesはunposted。公開URLを再確認し、WG勧告から採択・変更・保留になった箇所を照合する。
-Unicode 19.0 scopeと日程、script provisional assignments、CJK / property changes、emoji4文字とdirectional ZWJ sequenceの採否を追う。
-PRI #523 / #555 / #556のreview終了は確認済み。UTS #61の正式Status、finite automataの正式data公開、各feedbackのUTC dispositionは個別に確認する。
--->
+- [Unicode 19.0 の工程・repertoire 承認](../../events/utc-189-unicode-19-plan-and-repertoire.md)（189-C52〜C55）。
+- [4 script の暫定割当](../../events/utc-189-script-provisional-assignments.md)（189-C35〜C37、C51）。既存 block への暫定追加、Leibniz の15記号、Indic properties は [議事録要約](../../documents/utc-l2-26-232.md) へ。
+- [Unicode 19.0 の絵文字4文字と方向付き ZWJ sequence](../../events/utc-189-emoji-19-repertoire.md)（189-C33〜C34）。
+- [CJK horizontal extensions 4件](../../events/utc-189-cjk-horizontal-extensions.md)（189-C8〜C11）。G-source UNC と source・glyph の更新は [議事録要約](../../documents/utc-l2-26-232.md) へ。
+- [Finite automata の仕様・データ追加](../../events/utc-189-finite-automata-approval.md)（189-C24）、UTR \#25 Revision 17 の公開承認（189-C31）、[UTS \#61 の公開承認](../../events/utc-189-uts61-publication-approval.md)（189-C32）。
 
 ## 後続確認
 
-- [Recently Closed Action Items](../../documents/utc-l2-26-233.md) は前会合等の作業完了記録として参照する。
-- [review終了 event](../../events/utc-189-pri-523-555-556-review-closures.md) は受付終了をまとめる。次の一般feedbackは [PRI \#561](../../documents/pri-561.md)。
+- UTC \#190 に向けて、189-A96 / A132の MeitY への照会と、189-A129の既存 Maya numerals の property 再検討を追う。
+- 2026-12-30締切の受付は [PRI \#561](../../documents/pri-561.md) の一般 feedback、[PRI \#562](../../documents/pri-562.md) の UAX \#15、[PRI \#563](../../documents/pri-563.md) の UAX \#41 から確認する。次の締切日は議事録で2027-03-23と記録されている。
+- [Recently Closed Action Items](../../documents/utc-l2-26-233.md) と [PRI review終了](../../events/utc-189-pri-523-555-556-review-closures.md) に、前回からの作業完了とレビュー受付終了の記録をまとめる。
 
 ## 出典
 
@@ -64,4 +61,4 @@ PRI #523 / #555 / #556のreview終了は確認済み。UTS #61の正式Status、
 - `pri-555` - <https://www.unicode.org/review/pri555/>
 - `pri-556` - <https://www.unicode.org/review/pri556/>
 - `pri-561` - <https://www.unicode.org/review/pri561/>
-- `utc-l2-26-232` - <https://www.unicode.org/L2/L-curdoc.htm>（2026-11-03時点でminutesはunposted）
+- `utc-l2-26-232` - <https://www.unicode.org/L2/L2026/26232.htm>（registry date: 2026-11-23、Revision date: 2026-11-12）

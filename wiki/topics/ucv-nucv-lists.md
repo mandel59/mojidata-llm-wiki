@@ -86,7 +86,7 @@ UCV / NUCV の判断は、最終的には encoded character の source reference
 
 ## 出典
 
-- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date: 2026-11-10、Last Update: 2026-11-24）
 
 - `irg-n2702` - <https://www.unicode.org/irg/docs/n2702-Recommendations.pdf>
 - `irg-n2765` - <https://www.unicode.org/irg/docs/n2765-Recommendations.pdf>

@@ -36,7 +36,13 @@
 - [IRG \#67 WS2024 Version 6.0 review schedule](irg-67-ws2024-version6-review-schedule.md) (2026-10-15) - IRG \#67 が WS2024 Version 6.0 の生成と ORT review の日程を定めた。
 - [IRG \#67 horizontal extension dispositions](irg-67-horizontal-extension-dispositions.md) (2026-10-15) - IRG \#67 が4 body の horizontal extension へ受入勧告を行い、Vietnam 案には review を継続した。
 - [SEW \#189 script provisional assignment recommendations](sew-189-script-provisional-assignment-recommendations.md) (2026-10-23) - SEW が Maya、N’ti、Ndiko Jonam、KORE SEBELI の provisional assignment を UTC \#189 に勧告した段階。
+- [UTC \#189 CJK horizontal extensions 4件の採択](utc-189-cjk-horizontal-extensions.md) (2026-10-26) - UTC \#189がIRG \#67のG / T / UK / U horizontal extension勧告4件をUnicode 19.0向けに採択した。
+- [UTC \#189 UTS \#61の公開承認](utc-189-uts61-publication-approval.md) (2026-10-26) - UTC \#189がRevision 2 draft 4をもとにUnicode Set NotationをUTS \#61として公開することを承認した。
+- [UTC \#189 segmentation finite automataの採択](utc-189-finite-automata-approval.md) (2026-10-26) - UTC \#189がUAX \#14 / \#29にstate machine実装を記述し、Unicode 19.0のUCDに対応データを加える提案を採択した。
 - [ESR UTC \#189: 4 new characters and a directional ZWJ sequence](esr-189-four-characters-directional-zwj-recommendations.md) (2026-10-27) - L2/26-237RがEYES LOOKING RIGHTを新文字案からZWJ sequenceへ変更し、4新文字と合わせて勧告した。
+- [UTC \#189 Unicode 19.0のemoji repertoire採択](utc-189-emoji-19-repertoire.md) (2026-10-27) - UTC \#189が新文字4件と方向付きRGI ZWJ sequence 1件をUnicode 19.0向けに採択した。
+- [UTC \#189 新規4 scriptの暫定割当](utc-189-script-provisional-assignments.md) (2026-10-27) - UTC \#189がMaya、N’ti、Ndiko Jonam、Kore Sebeliのcode pointsを暫定割当した。
+- [UTC \#189 Unicode 19.0の工程・repertoire承認](utc-189-unicode-19-plan-and-repertoire.md) (2026-10-28) - UTC \#189がUnicode 19.0の工程、3 scriptの1,487文字、追加94文字と7 standardized variation sequencesを承認した。
 
 ## By Topic
 
@@ -50,6 +56,7 @@
 - [IVD 2026-08-03 Moji_Joho registration](ivd-2026-08-03-moji-joho-registration.md) (2026-08-03)
 - [IRG \#67 TCA U+2403D source replacement](irg-67-tca-u2403d-source-replacement.md) (2026-10-12)
 - [IRG \#67 horizontal extension dispositions](irg-67-horizontal-extension-dispositions.md) (2026-10-15)
+- [UTC \#189 CJK horizontal extensions 4件の採択](utc-189-cjk-horizontal-extensions.md) (2026-10-26)
 
 ### [CJK Hybrid Characters](../topics/cjk-hybrid-characters.md)
 
@@ -70,6 +77,7 @@
 - [WG2 \#31 ideographic-description refinement](wg2-31-ideographic-description-refinement.md) (1996-08-16)
 - [IRG M66.17 CJKV Components forward to WG2](irg-m66-17-cjkv-components-forward-to-wg2.md) (2026-03-19)
 - [IRG N2878R3 CJKV Components final proposal](irg-n2878r3-cjkv-components-final-proposal.md) (2026-03-20)
+- [UTC \#189 Unicode 19.0の工程・repertoire承認](utc-189-unicode-19-plan-and-repertoire.md) (2026-10-28)
 
 ### [Early IRG History (1993–1996)](../topics/early-irg-history.md)
 
@@ -89,10 +97,12 @@
 ### [Emoji Interoperability and Intake](../topics/emoji-interoperability-and-intake.md)
 
 - [ESR UTC \#189: 4 new characters and a directional ZWJ sequence](esr-189-four-characters-directional-zwj-recommendations.md) (2026-10-27)
+- [UTC \#189 Unicode 19.0のemoji repertoire採択](utc-189-emoji-19-repertoire.md) (2026-10-27)
 
 ### [Emoji Repertoire Proposals](../topics/emoji-repertoire-proposals.md)
 
 - [ESR UTC \#189: 4 new characters and a directional ZWJ sequence](esr-189-four-characters-directional-zwj-recommendations.md) (2026-10-27)
+- [UTC \#189 Unicode 19.0のemoji repertoire採択](utc-189-emoji-19-repertoire.md) (2026-10-27)
 
 ### [Ideographic Variation Database](../topics/ideographic-variation-database.md)
 
@@ -114,6 +124,7 @@
 - [IRG N2870 Japan feedback on J-source disposition](irg-n2870-japan-feedback-on-j-source-disposition.md) (2025-09-25)
 - [IRG M66.16 kIRG_SGSource establishment](irg-m66-16-kirg-sgsource-establishment.md) (2026-03-19)
 - [IRG \#67 horizontal extension dispositions](irg-67-horizontal-extension-dispositions.md) (2026-10-15)
+- [UTC \#189 CJK horizontal extensions 4件の採択](utc-189-cjk-horizontal-extensions.md) (2026-10-26)
 
 ### [IRG Working Process and Liaison](../topics/irg-working-process-and-liaison.md)
 
@@ -163,6 +174,7 @@
 ### [KORE SEBELI Script](../topics/kore-sebeli-script.md)
 
 - [SEW \#189 script provisional assignment recommendations](sew-189-script-provisional-assignment-recommendations.md) (2026-10-23)
+- [UTC \#189 新規4 scriptの暫定割当](utc-189-script-provisional-assignments.md) (2026-10-27)
 
 ### [kZVariant](../topics/kzvariant.md)
 
@@ -171,14 +183,18 @@
 ### [Maya Hieroglyph Encoding](../topics/maya-hieroglyph-encoding.md)
 
 - [SEW \#189 script provisional assignment recommendations](sew-189-script-provisional-assignment-recommendations.md) (2026-10-23)
+- [UTC \#189 新規4 scriptの暫定割当](utc-189-script-provisional-assignments.md) (2026-10-27)
 
 ### [N'ti Script](../topics/nti-script.md)
 
 - [SEW \#189 script provisional assignment recommendations](sew-189-script-provisional-assignment-recommendations.md) (2026-10-23)
+- [UTC \#189 新規4 scriptの暫定割当](utc-189-script-provisional-assignments.md) (2026-10-27)
 
 ### [Script Encoding Pipeline](../topics/script-encoding-pipeline.md)
 
 - [SEW \#189 script provisional assignment recommendations](sew-189-script-provisional-assignment-recommendations.md) (2026-10-23)
+- [UTC \#189 新規4 scriptの暫定割当](utc-189-script-provisional-assignments.md) (2026-10-27)
+- [UTC \#189 Unicode 19.0の工程・repertoire承認](utc-189-unicode-19-plan-and-repertoire.md) (2026-10-28)
 
 ### [Small Seal Script](../topics/small-seal-script.md)
 
@@ -193,6 +209,7 @@
 ### [UAX \#45 / U-Source Ideographs](../topics/uax45-u-source-ideographs.md)
 
 - [UTC \#187 UAX \#45 FutureWS additions](utc-187-uax45-futurews-additions.md) (2026-04-11)
+- [UTC \#189 CJK horizontal extensions 4件の採択](utc-189-cjk-horizontal-extensions.md) (2026-10-26)
 
 ### [UAX \#60 Data for East Asian Scripts](../topics/uax60-large-east-asian-scripts.md)
 
@@ -212,15 +229,20 @@
 - [UTC \#188 Unicode 18.0 release authorization](utc-188-unicode-18-release-authorization.md) (2026-07-30)
 - [UAX \#60 Unicode 18.0 first published version](uax60-unicode-18-first-published-version.md) (2026-09-02)
 - [UTC \#189向けPRI \#523・\#555・\#556のreview終了](utc-189-pri-523-555-556-review-closures.md) (2026-10-05)
+- [UTC \#189 UTS \#61の公開承認](utc-189-uts61-publication-approval.md) (2026-10-26)
+- [UTC \#189 segmentation finite automataの採択](utc-189-finite-automata-approval.md) (2026-10-26)
 
 ### [Unicode Release Coordination and Publication](../topics/unicode-release-coordination-and-publication.md)
 
 - [UTC \#188 Unicode 18.0 release authorization](utc-188-unicode-18-release-authorization.md) (2026-07-30)
 - [UTC \#189向けPRI \#523・\#555・\#556のreview終了](utc-189-pri-523-555-556-review-closures.md) (2026-10-05)
+- [UTC \#189 UTS \#61の公開承認](utc-189-uts61-publication-approval.md) (2026-10-26)
+- [UTC \#189 Unicode 19.0の工程・repertoire承認](utc-189-unicode-19-plan-and-repertoire.md) (2026-10-28)
 
 ### [Unicode Set Notation](../topics/unicode-set-notation.md)
 
 - [UTC \#189向けPRI \#523・\#555・\#556のreview終了](utc-189-pri-523-555-556-review-closures.md) (2026-10-05)
+- [UTC \#189 UTS \#61の公開承認](utc-189-uts61-publication-approval.md) (2026-10-26)
 
 ### [Unihan Data Format and Property Syntax](../topics/unihan-data-format-and-property-syntax.md)
 
@@ -230,6 +252,7 @@
 
 - [Unicode 13.0 kZVariant data overhaul](unicode-13-kzvariant-data-overhaul.md) (2020-03-10)
 - [IVD 2026-08-03 Moji_Joho registration](ivd-2026-08-03-moji-joho-registration.md) (2026-08-03)
+- [UTC \#189 CJK horizontal extensions 4件の採択](utc-189-cjk-horizontal-extensions.md) (2026-10-26)
 
 ## By Body
 
@@ -264,7 +287,13 @@
 - [UTC \#188 Unicode 18.0 release authorization](utc-188-unicode-18-release-authorization.md) (2026-07-30)
 - [UTC \#189向けPRI \#523・\#555・\#556のreview終了](utc-189-pri-523-555-556-review-closures.md) (2026-10-05)
 - [SEW \#189 script provisional assignment recommendations](sew-189-script-provisional-assignment-recommendations.md) (2026-10-23)
+- [UTC \#189 CJK horizontal extensions 4件の採択](utc-189-cjk-horizontal-extensions.md) (2026-10-26)
+- [UTC \#189 UTS \#61の公開承認](utc-189-uts61-publication-approval.md) (2026-10-26)
+- [UTC \#189 segmentation finite automataの採択](utc-189-finite-automata-approval.md) (2026-10-26)
 - [ESR UTC \#189: 4 new characters and a directional ZWJ sequence](esr-189-four-characters-directional-zwj-recommendations.md) (2026-10-27)
+- [UTC \#189 Unicode 19.0のemoji repertoire採択](utc-189-emoji-19-repertoire.md) (2026-10-27)
+- [UTC \#189 新規4 scriptの暫定割当](utc-189-script-provisional-assignments.md) (2026-10-27)
+- [UTC \#189 Unicode 19.0の工程・repertoire承認](utc-189-unicode-19-plan-and-repertoire.md) (2026-10-28)
 
 ### Unicode Consortium
 

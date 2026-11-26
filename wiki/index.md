@@ -17,12 +17,12 @@ okf_version: "0.1"
 
 ## Current Focus
 
-- [IRG Meeting \#68](meetings/irg/irg-meeting-68.md) - Webex開催案内、UCV / NUCV review、WS2024 Version 6.0、T-source修正案への入口。
+- [IRG Meeting \#68](meetings/irg/irg-meeting-68.md) - 2026-11-24版 agenda、WS2024 Version 6.0、T-source改訂案への入口。
 
 - [U-source horizontal extension 66文字案](documents/utc-l2-26-274.md) - 2026-11-10提出。添付data、unification の根拠、74文字案との関係を追う。
 
-- [UTC Meeting \#189](meetings/utc/utc-meeting-189.md) - 改訂ESR / RMG、SEI report、PRI終了を反映。Unicode 19.0計画と会合の採択確認を分けて追う。
-- [UTC \#190 feedback](documents/pri-561.md) - 12月30日締切の、次回向け一般feedback受付。
+- [UTC Meeting \#189](meetings/utc/utc-meeting-189.md) - 公開議事録草案と Unicode 19.0 の主要決定。
+- [UTC \#190 feedback](documents/pri-561.md)、[UAX \#15 review](documents/pri-562.md)、[UAX \#41 review](documents/pri-563.md) - いずれも2026-12-30締切。
 
 - [Early IRG History (1993–1996)](topics/early-irg-history.md) - 1993年の設立案から1996年の第7回・WG2第31回へ。source column、構成記法、配置判断を現在と比較。
 
@@ -41,10 +41,13 @@ okf_version: "0.1"
 
 ## Current Decisions and Milestones
 
-- [ESR \#189の改訂emoji勧告](events/esr-189-four-characters-directional-zwj-recommendations.md) - 新文字4件とdirectional ZWJ sequence。
+- [UTC \#189 Unicode 19.0の工程・repertoire承認](events/utc-189-unicode-19-plan-and-repertoire.md) - 2027年の公開工程、3 scriptとその他の追加。
+- [UTC \#189 emoji採択](events/utc-189-emoji-19-repertoire.md) - 絵文字4文字と方向付き ZWJ sequence。
+- [UTC \#189 CJK horizontal extensions採択](events/utc-189-cjk-horizontal-extensions.md) - G / T / UK / U の4件。
+- [Finite automata採択](events/utc-189-finite-automata-approval.md) と [UTS \#61公開承認](events/utc-189-uts61-publication-approval.md)。
 - [PRI \#523・\#555・\#556のreview終了](events/utc-189-pri-523-555-556-review-closures.md) - UTS \#61の公開予定と、一般feedbackの次会合への移行。
 
-- [SEW \#189 script 勧告](events/sew-189-script-provisional-assignment-recommendations.md) - Maya / N’ti / Ndiko Jonam / KORE SEBELI。UTCの採択確認とは分けるWG勧告。
+- [UTC \#189 暫定割当](events/utc-189-script-provisional-assignments.md) - Maya / N’ti / Ndiko Jonam / Kore Sebeli。
 
 - [IRG \#67 horizontal extension dispositions](events/irg-67-horizontal-extension-dispositions.md) - 4 body の受入勧告と Vietnam の継続 review。
 - [IRG \#67 WS2024 Version 6.0 schedule](events/irg-67-ws2024-version6-review-schedule.md) - 次版作成、ORT review、次期提出準備。

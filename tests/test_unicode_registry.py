@@ -136,6 +136,25 @@ ROOT_SAMPLE = """
 
 
 class RegistryParserTest(unittest.TestCase):
+    def test_parse_irg_document_with_unclosed_anchor(self) -> None:
+        register_url = "https://www.unicode.org/irg/IRG-curdoc.html"
+        sample = """
+        <table>
+        <tr><td><a href="docs/n3009r-TSourceGlyphIssues.pdf">IRG N3009R</td>
+        <td>Request to revise the glyph for T-source ideographs</td>
+        <td>LIN, Anning</td><td>2026-11-15</td></tr>
+        <tr><td>IRG N3010</td><td></td><td></td><td></td></tr>
+        </table>
+        """
+        revision, reserved = parse_register_documents("irg", sample, register_url)
+        self.assertEqual(revision["entry_id"], "irg-n3009r")
+        self.assertEqual(revision["status"], "available")
+        self.assertEqual(
+            revision["document_url"], "https://www.unicode.org/irg/docs/n3009r-TSourceGlyphIssues.pdf"
+        )
+        self.assertEqual(reserved["entry_id"], "irg-n3010")
+        self.assertIsNone(reserved["document_url"])
+
     def test_parse_utc_document(self) -> None:
         entries = parse_register_documents("utc", UTC_SAMPLE, "https://www.unicode.org/L2/L-curdoc.htm")
         self.assertEqual(len(entries), 1)

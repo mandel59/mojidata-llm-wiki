@@ -2,6 +2,13 @@
 
 このファイルは OKF bundle の作業ログです。新しい日付を上に置き、各日付の下に flat list で entries を追記します。
 
+## 2026-11-26
+
+- **Catalog** - UTC / WG2 / IRG / PRI の最新 register を同期。`L2/26-232` の公開、`IRG N3006` の日付更新、`IRG N3009R` と `PRI #562` / `#563` の追加を反映。IRG の閉じタグが省かれたリンクも取り込めるようパーサーを修正し、過去 entries を保持した。
+- **UTC** - [L2/26-232](documents/utc-l2-26-232.md) の公開議事録草案を要約し、[第189回会合](meetings/utc/utc-meeting-189.md) と Unicode 19.0 の工程、script、emoji、CJK horizontal extensions、finite automata、UTS \#61 の6件の決定を接続した。
+- **PRI** - [\#562](documents/pri-562.md) と [\#563](documents/pri-563.md) を精読。UAX \#15 の buffer 条件に関する action item と現行草案との差、および UAX \#41 の Revision 表示と URL の不一致を記録した。
+- **IRG** - [N2982 agenda](documents/irg-n2982.md) の2026-11-24版、[N3009R](documents/irg-n3009.md) の拓本と字形比較を反映。N3001の IRG 配布版と UTC 版は同一の PDF。N2979 / N2980 / N3002〜N3005 の登録先は再確認時に HTTP 404 だった。
+
 ## 2026-11-13
 
 - **Catalog** - UTC / WG2 / IRG / PRIの最新registerを再取得し、続けてIRG Register-2751を指定同期。IRG N2978 / N2981 / N2982の日付を2026-10-20 / 2026-10-22 / 2026-11-10へ更新し、250行のregister_urlを固定archiveへ移した。IRG全3052件と過去revisionを保持した。

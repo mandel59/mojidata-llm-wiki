@@ -11,6 +11,7 @@ topics: [emoji-repertoire-proposals, emoji-interoperability-and-intake]
 meetings: [utc-meeting-189]
 tags: [event, emoji, zwj, recommendation]
 timestamp: "2026-11-03T00:00:00+09:00"
+events: [utc-189-emoji-19-repertoire]
 ---
 
 # ESR UTC \#189: 4 new characters and a directional ZWJ sequence
@@ -30,6 +31,8 @@ ESRの改訂reportは、Unicode 19.0向けの5 emoji候補を「新文字4件と
 ## 影響範囲
 
 [Emoji Repertoire Proposals](../topics/emoji-repertoire-proposals.md) では、emojiの追加件数と新規コードポイントの数を区別する。既存👀のCLDR short nameをEYES LOOKING LEFTに変更する依頼案も、このdirectional pairの文脈にある。
+
+会合への反映は [UTC の emoji 採択](utc-189-emoji-19-repertoire.md) を参照。
 
 ## 関連ページ
 

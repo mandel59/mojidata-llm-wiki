@@ -4,7 +4,7 @@ title: Lin Anning
 description: G-sourceおよびT-source representative glyphの修正提案を提出するcontributor。
 slug: lin-anning
 bodies: [IRG]
-documents: [irg-n2962, irg-n3009]
+documents: [irg-n2962, irg-n3009, irg-n3009r]
 topics: [g-source-glyph-and-reference-issues, irg-source-data-and-representative-glyphs, t-source-representative-glyph-issues]
 tags: [person, g-source, representative-glyphs]
 timestamp: 2026-07-06T21:31:45+09:00
@@ -22,7 +22,7 @@ Lin Anning は、9 G-source glyphs の revision request を提出した contribu
 | 文書 | 役割 |
 | --- | --- |
 | `IRG N2962` | 9 G-source glyphs の revision request。 |
-| [IRG N3009](../documents/irg-n3009.md) | U+31D74 / U+28DB3のT-source glyph修正をTCAへ求める。 |
+| [IRG N3009 / N3009R](../documents/irg-n3009.md) | TCA に T-source glyph の修正を求め、改訂版で根拠と比較例を追加した。 |
 
 ## 関連トピック
 
@@ -34,6 +34,6 @@ Lin Anning は、9 G-source glyphs の revision request を提出した contribu
 
 ## 出典
 
-- `irg-n3009` - <https://www.unicode.org/irg/docs/n3009-TSourceGlyphIssues.pdf>（registry date: 2026-11-02。N2982 §9.1の公開リンク）
+- `irg-n3009r` - <https://www.unicode.org/irg/docs/n3009r-TSourceGlyphIssues.pdf>（registry date: 2026-11-15）
 
 - `irg-n2962` - <https://www.unicode.org/irg/docs/n2962-GSourceGlyphIssues.pdf>

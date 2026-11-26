@@ -76,15 +76,22 @@ class RegistryHTMLParser(HTMLParser):
         if self._anchor_text is not None:
             self._anchor_text.append(data)
 
+    def _finish_anchor(self) -> None:
+        if self._anchor_href is None or self._anchor_text is None:
+            return
+        link = Link(clean_text("".join(self._anchor_text)), self._anchor_href)
+        self.links.append(link)
+        if self._cell_links is not None:
+            self._cell_links.append(link)
+        self._anchor_href = None
+        self._anchor_text = None
+
     def handle_endtag(self, tag: str) -> None:
-        if tag == "a" and self._anchor_href and self._anchor_text is not None:
-            link = Link(clean_text("".join(self._anchor_text)), self._anchor_href)
-            self.links.append(link)
-            if self._cell_links is not None:
-                self._cell_links.append(link)
-            self._anchor_href = None
-            self._anchor_text = None
+        if tag == "a":
+            self._finish_anchor()
         elif tag in {"td", "th"} and self._row_cells is not None and self._cell_text is not None:
+            # Some IRG register rows omit the closing anchor tag before the cell ends.
+            self._finish_anchor()
             self._row_cells.append(Cell(clean_text("".join(self._cell_text)), tuple(self._cell_links or [])))
             self._cell_text = None
             self._cell_links = None

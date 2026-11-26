@@ -9,12 +9,12 @@ document_type: "proposal"
 registry: "irg"
 date: "2026-10-13"
 source: "TCA"
-documents: ["irg-n2972", "irg-n2935", "irg-n2946"]
+documents: ["irg-n2972", "irg-n2935", "irg-n2946", utc-l2-26-232]
 topics: ["cjk-horizontal-extensions", "t-source-representative-glyph-issues"]
 tags: ["document", "irg", "proposal"]
 people: ["tca", "irg"]
 meetings: ["irg-meeting-67"]
-events: ["irg-67-tca-u2403d-source-replacement", "irg-67-horizontal-extension-dispositions"]
+events: ["irg-67-tca-u2403d-source-replacement", "irg-67-horizontal-extension-dispositions", utc-189-cjk-horizontal-extensions]
 ---
 
 # IRG N2972R
@@ -32,6 +32,8 @@ PDF / registry date は2026-10-13、総数は700字を維持する。
 - No.420 の revision が記録する source-owner の判断は、関連 event に集約する。
 
 ## 後続決定
+
+Unicode 19.0向けの会合決定は [UTC の horizontal extensions 採択](../events/utc-189-cjk-horizontal-extensions.md) へ。
 
 後続の勧告と継続 review は [IRG \#67 horizontal extension disposition](../events/irg-67-horizontal-extension-dispositions.md)に集約する。
 

@@ -74,7 +74,7 @@ Meeting \#67 agenda は、`CJK Unified Ideographs Components-B` に入る 11 ide
 
 [N2982](../documents/irg-n2982.md) §5はVersion 6.0を火曜・水曜のreview対象とする。§5.3のsource別glyph更新予定とfont提出の記録は同文書の要約へ。会合の入口は [IRG \#68](../meetings/irg/irg-meeting-68.md)。
 
-<!-- editorial: 2026-11-13の再取得でN2979 / N2980はHTTP 404。本文公開後にVersion 6.0の候補・glyph・attributesを確認する。 -->
+<!-- editorial: 2026-11-26の再取得でN2979 / N2980はHTTP 404。本文公開後にVersion 6.0の候補・glyph・attributesを確認する。 -->
 
 ### 初期 IRG との接続
 
@@ -107,7 +107,7 @@ Meeting \#67 agenda は、`CJK Unified Ideographs Components-B` に入る 11 ide
 
 ## 出典
 
-- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date: 2026-11-10、Last Update: 2026-11-24）
 
 - `irg-n2938` - <https://www.unicode.org/irg/docs/n2938-MacaoSARActivityReport.pdf>
 - `irg-n2939` - <https://www.unicode.org/irg/docs/n2939-TCAActivityReport.pdf>

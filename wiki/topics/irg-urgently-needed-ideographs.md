@@ -4,7 +4,7 @@ title: IRG Urgently Needed Ideographs
 description: IRG の UNC 提出経路と個別提案の evidence、審査段階。
 slug: irg-urgently-needed-ideographs
 bodies: [IRG]
-documents: [irg-n2850r, irg-n2969, irg-n2969r, utc-l2-26-238]
+documents: [irg-n2850r, irg-n2969, irg-n2969r, utc-l2-26-238, utc-l2-26-232]
 topics: [irg-working-process-and-liaison]
 meetings: [irg-meeting-67, utc-meeting-189]
 status: active
@@ -31,7 +31,7 @@ Urgently Needed Character（UNC）は、通常の working set と区別して審
 
 ## UTC \#189 への接続
 
-[CJK & Unihan 勧告](../documents/utc-l2-26-238.md) §12 は IRG M67.07 を受け、U+2B81F と GHS prefix の追加を勧告する。IRGの処置と Unicode 19.0 の採択を区別し、UTC minutes を待つ。
+[CJK & Unihan 勧告](../documents/utc-l2-26-238.md) §12 は IRG M67.07 を受け、U+2B81F と GHS prefix の追加を勧告する。[UTC \#189 議事録草案](../documents/utc-l2-26-232.md) の189-C7は Extension D 末尾の U+2B81F を Unicode 19.0 に受け入れたと記録する。
 
 ## 関連文書
 

@@ -8,6 +8,7 @@
 
 ### 2026
 
+- [L2/26-232](utc-l2-26-232.md) - UTC 第189回の公開議事録草案。Unicode 19.0の計画、文字・データ・仕様の決定、次会合へのaction itemsを記録する。
 - [L2/26-274](utc-l2-26-274.md) - 66 encoded CJK Unified Ideographs へ kIRG_USource values と U-source representative glyphs を追加する2026年11月の提案。
 - [L2/26-241](utc-l2-26-241.md) - 改訂RMG reportが Unicode 19.0 の2,075文字の具体案と2027年の工程を示す。本文・脚注には旧集計が残る。
 - [L2/26-237](utc-l2-26-237.md) - 改訂ESR reportが Unicode 19.0 向けに新文字4件と EYES LOOKING RIGHT の RGI ZWJ sequence を勧告する。
@@ -379,8 +380,8 @@
 
 ### 2026
 
-- [IRG N2982](irg-n2982.md) - 2026-11-10版の第68回IRG会合agenda。WS2024 Version 6.0、前回follow-up、V / U horizontal extensionsを束ねる。
-- [IRG N3009](irg-n3009.md) - Lin AnningがU+31D74 / U+28DB3のT-source glyph修正と、U+31D74のstroke metadata変更を求める。
+- [IRG N3009](irg-n3009.md) - T-source glyph 検討7文字、U+31D74の修正案と条件付き stroke metadata。
+- [IRG N2982](irg-n2982.md) - 2026-11-24版の第68回 IRG agenda。WS2024 Version 6.0、horizontal extensions、T-source glyph 改訂案を扱う。
 - [IRG N3008](irg-n3008.md) - GB/T 16500-1998「信息交换用汉字编码字符集 第七辅助集」の原資料。3,778文字の既存規格を2026-10-30にIRG Registryへ再掲。
 - [IRG N3007](irg-n3007.md) - GB/T 15564-1995「图文电视广播用汉字编码字符集 香港子集」の原資料。111文字の既存規格を2026-10-30にIRG Registryへ再掲。
 - [IRG N2981](irg-n2981.md) - 第68回IRG会合のWebex開催、2027-02-19の参加登録・文書提出期限を告知するFirst Call。
@@ -593,6 +594,8 @@
 
 ### 2026
 
+- [PRI \#563](pri-563.md) - Unicode 19.0向けUAX \#41の共通参照草案。版付きデータURLの更新と旧Normalization Charts参照の削除を扱う。
+- [PRI \#562](pri-562.md) - Unicode 19.0向けUAX \#15 Revision 59草案。旧normalization chartsへの参照削除をreviewする。
 - [PRI \#561](pri-561.md) - UTC Meeting \#190向けの一般feedback受付。Openでclosing dateは2026-12-30。
 - [PRI \#560](pri-560.md) - UAX \#50 Revision 36 draft 2のemoji縦書き表示とTable 3更新をreviewするOpen PRI。
 - [PRI \#559](pri-559.md) - IRG restructuring、CmptB status、source-tag syntax、residual strokes を更新する UAX \#45 draft の PRI。

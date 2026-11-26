@@ -11,6 +11,7 @@ meetings: [utc-meeting-189]
 status: recommended
 tags: [event, script, recommendation, sew]
 timestamp: "2026-10-25T00:00:00+09:00"
+events: [utc-189-script-provisional-assignments]
 ---
 
 # SEW \#189 script provisional assignment recommendations
@@ -40,7 +41,7 @@ SEW は pipeline 更新と compliant fonts の提出支援を勧告した。KORE
 
 各 script の最新版 proposal と、UTC に求められた処置を結びつける入口になる。
 
-<!-- editorial: 後続確認は [UTC Meeting \#189](../meetings/utc/utc-meeting-189.md) の minutes で行う。 -->
+UTC の後続決定は [新規4 script の暫定割当](utc-189-script-provisional-assignments.md) を参照。
 
 ## 関連ページ
 

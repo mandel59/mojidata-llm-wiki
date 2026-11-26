@@ -4,10 +4,10 @@ title: Unicode Release Coordination and Publication
 description: Unicode 18.0 の beta gate、UTC release authorization、versioned artifacts、publication coordination。
 slug: unicode-release-coordination-and-publication
 bodies: [UTC]
-documents: [utc-l2-25-230r, utc-l2-26-008r, utc-l2-26-092, utc-l2-26-093, utc-l2-26-095, utc-l2-26-097, utc-l2-26-101, utc-l2-26-102, utc-l2-26-150, utc-l2-26-151, utc-l2-26-152, utc-l2-26-153, utc-l2-26-155, utc-l2-26-159, utc-l2-26-160r, utc-l2-26-215, pri-547, pri-548, pri-549, pri-550, utc-l2-26-104, utc-l2-26-126, utc-l2-26-231, utc-l2-26-232, utc-l2-26-233, utc-l2-26-234, utc-l2-26-235, utc-l2-26-236, utc-l2-26-237, utc-l2-26-238, utc-l2-26-239, utc-l2-26-240, utc-l2-26-241, utc-l2-26-242, utc-l2-26-261, utc-l2-26-241r, pri-523, pri-555, pri-556, pri-561]
+documents: [utc-l2-25-230r, utc-l2-26-008r, utc-l2-26-092, utc-l2-26-093, utc-l2-26-095, utc-l2-26-097, utc-l2-26-101, utc-l2-26-102, utc-l2-26-150, utc-l2-26-151, utc-l2-26-152, utc-l2-26-153, utc-l2-26-155, utc-l2-26-159, utc-l2-26-160r, utc-l2-26-215, pri-547, pri-548, pri-549, pri-550, utc-l2-26-104, utc-l2-26-126, utc-l2-26-231, utc-l2-26-232, utc-l2-26-233, utc-l2-26-234, utc-l2-26-235, utc-l2-26-236, utc-l2-26-237, utc-l2-26-238, utc-l2-26-239, utc-l2-26-240, utc-l2-26-241, utc-l2-26-242, utc-l2-26-261, utc-l2-26-241r, pri-523, pri-555, pri-556, pri-561, pri-562, pri-563]
 topics: [unicode-18-change-sources, iso-10646-edition-and-code-charts, unicode-properties-and-algorithms, emoji-repertoire-proposals]
 meetings: [utc-meeting-187, utc-meeting-188, utc-meeting-189]
-events: [utc-188-unicode-18-release-authorization, utc-189-pri-523-555-556-review-closures]
+events: [utc-188-unicode-18-release-authorization, utc-189-pri-523-555-556-review-closures, utc-189-unicode-19-plan-and-repertoire, utc-189-uts61-publication-approval]
 status: released
 tags: [unicode-18, release, charts, editorial, publication, liaison]
 timestamp: "2026-11-03T00:00:00+09:00"
@@ -42,7 +42,7 @@ Final publication は core specification、versioned code charts、`/Public/18.0
 
 ### UTC \#189の公開資料
 
-[UTC Meeting \#189](../meetings/utc/utc-meeting-189.md) に [agenda](../documents/utc-l2-26-231.md)、WG reports、公開された [SEI report](../documents/utc-l2-26-242.md) を束ねた。ESR / RMGは2026-10-27の改訂版がある。L2/26-232 minutesは2026-11-03のcatalogでも `unposted` のため、WG勧告と会合の正式決定を区別する。
+[UTC Meeting \#189](../meetings/utc/utc-meeting-189.md) に [議事録草案](../documents/utc-l2-26-232.md)、agenda、WG reports を束ねる。RMG の日程と収録対象の会合決定は [Unicode 19.0 の工程・repertoire 承認](../events/utc-189-unicode-19-plan-and-repertoire.md) を参照。
 
 ### Beta review gate
 
@@ -85,6 +85,11 @@ Final release では `/Public/18.0.0/` が固定された data root になり、
 [RMG改訂report](../documents/utc-l2-26-241.md) は具体的なscopeを2,075文字と集計し、2027-09-15 releaseを提案する。旧2,090という脚注などとの不一致と集計範囲はreport pageに集約した。[Editorial](../documents/utc-l2-26-236.md) / [Charts](../documents/utc-l2-26-240.md) はbetaでのPDF review、検索・引用・archive改善を報告する。release直前のLLM reviewで発生したtriage負荷を踏まえ、内容QAとstagingの前倒しを求める。
 
 [PRIのreview終了 event](../events/utc-189-pri-523-555-556-review-closures.md) と、次の [PRI \#561](../documents/pri-561.md) の一般feedback受付へ。12月30日のreview deadlineと最終仕様・dataの公開を分けて追う。
+
+
+## Unicode 19.0向けの UAX \#15 / \#41 review
+
+[PRI \#562](../documents/pri-562.md) は normalization の旧 charts 参照削除、[PRI \#563](../documents/pri-563.md) はそれに対応する共通参照表と versioned data URLs の更新を扱う。どちらも2026-12-30締切。
 
 ## 関連文書
 
@@ -144,7 +149,7 @@ Final release では `/Public/18.0.0/` が固定された data root になり、
 - Unicode 18.0.0 release page - <https://www.unicode.org/versions/Unicode18.0.0/>
 - Unicode 18.0.0 versioned data - <https://www.unicode.org/Public/18.0.0/>
 - Unicode 18.0.0 code charts - <https://www.unicode.org/Public/18.0.0/charts/>
-- `utc-l2-26-232` - <https://www.unicode.org/L2/L-curdoc.htm>（2026-11-03時点でminutesはunposted）
+- `utc-l2-26-232` - <https://www.unicode.org/L2/L2026/26232.htm>（registry date: 2026-11-23、Revision date: 2026-11-12）
 - `utc-l2-26-231` - <https://www.unicode.org/L2/L2026/26231.htm>（registry date: 2026-10-23）
 - `utc-l2-26-241r` - <https://www.unicode.org/L2/L2026/26241r-rmg-report-utc189.pdf>（registry date: 2026-10-27）
 - `utc-l2-26-236` - <https://www.unicode.org/L2/L2026/26236-edc-report-utc189.pdf>（registry date: 2026-10-24）

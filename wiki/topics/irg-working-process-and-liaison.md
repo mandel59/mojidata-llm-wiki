@@ -78,7 +78,7 @@ IRG の提出・審査手順と会合運営を扱う。技術的な文字判断�
 ## 出典
 
 - `irg-n2981` - <https://www.unicode.org/irg/docs/n2981-FirstCallIRG68.pdf>（registry date: 2026-10-22）
-- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date: 2026-11-10、Last Update: 2026-11-24）
 
 - `irg-n2850r` - <https://www.unicode.org/irg/docs/n2850r-PPv18d2.html>
 - `irg-n2966` - <https://www.unicode.org/irg/docs/n2966-SC2N5065.pdf>

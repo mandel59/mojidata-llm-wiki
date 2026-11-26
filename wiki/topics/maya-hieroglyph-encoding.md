@@ -4,12 +4,12 @@ title: Maya Hieroglyph Encoding
 description: Codical Maya と Classic Maya Hieroglyphs Extended-A の staged / unified encoding。
 slug: maya-hieroglyph-encoding
 bodies: [UTC, WG2]
-documents: [utc-l2-26-145, utc-l2-26-145r, utc-l2-26-146, utc-l2-26-151, utc-l2-26-158, wg2-n5354, wg2-n5365, wg2-n5366, wg2-n5367, utc-l2-26-145r2, utc-l2-26-145r3, utc-l2-26-239, utc-l2-26-145r4, utc-l2-26-242]
+documents: [utc-l2-26-145, utc-l2-26-145r, utc-l2-26-146, utc-l2-26-151, utc-l2-26-158, wg2-n5354, wg2-n5365, wg2-n5366, wg2-n5367, utc-l2-26-145r2, utc-l2-26-145r3, utc-l2-26-239, utc-l2-26-145r4, utc-l2-26-242, utc-l2-26-232]
 meetings: [utc-meeting-188, wg2-meeting-73, utc-meeting-189]
-status: proposed
+status: provisional
 tags: [script, maya, hieroglyphs, format-controls, extension]
 timestamp: "2026-11-03T00:00:00+09:00"
-events: [sew-189-script-provisional-assignment-recommendations]
+events: [sew-189-script-provisional-assignment-recommendations, utc-189-script-provisional-assignments]
 ---
 
 # Maya Hieroglyph Encoding
@@ -57,6 +57,8 @@ Codical Version 1.81 は joiners、appearance modifiers、segment delimiters、c
 ## UTC \#189の前後の改訂
 
 最新版は [L2/26-145R4](../documents/utc-l2-26-145.md) Version 1.81。481文字と32 controls の2 block、計513文字を維持する。既存numeralsのScript値に関する本文とデータ案の不一致もdocument pageに記した。SEW review の節目は [canonical event](../events/sew-189-script-provisional-assignment-recommendations.md) へ。Extended-A は in process の別案として扱う。
+
+189-C51 による暫定割当は [UTC の決定](../events/utc-189-script-provisional-assignments.md) を参照。
 
 ## 関連文書
 

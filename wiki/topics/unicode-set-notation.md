@@ -5,13 +5,13 @@ description: "UTS #61 draft が定義する、Unicode specifications と tools �
 slug: unicode-set-notation
 aliases: ["UTS #61", UnicodeSet]
 bodies: [UTC]
-documents: [utc-l2-26-111, utc-l2-26-092, utc-l2-26-096, utc-l2-26-235, utc-l2-26-226, pri-523]
+documents: [utc-l2-26-111, utc-l2-26-092, utc-l2-26-096, utc-l2-26-235, utc-l2-26-226, pri-523, utc-l2-26-232]
 topics: [unicode-properties-and-algorithms]
 meetings: [utc-meeting-187, utc-meeting-189]
 status: draft-uts
 tags: [uts61, unicode-set, properties, algorithms, tooling]
 timestamp: "2026-11-03T00:00:00+09:00"
-events: [utc-189-pri-523-555-556-review-closures]
+events: [utc-189-pri-523-555-556-review-closures, utc-189-uts61-publication-approval]
 ---
 
 # Unicode Set Notation
@@ -53,6 +53,8 @@ Unicode specifications では、POSIX-style property queries を避け、`\p` �
 ### segmentation用のdialect
 
 Revision 2の8節はUAX \#14 / UAX \#29向けにimplicit property queriesとvariablesを導入する。一般のUnicodeSet構文・APIのsubset・仕様本文のdialectを同一視しない。
+
+189-C32による [公開承認](../events/utc-189-uts61-publication-approval.md) 後も、2026-11-26時点の公式入口は Draft を表示する。
 
 ## 関連文書
 

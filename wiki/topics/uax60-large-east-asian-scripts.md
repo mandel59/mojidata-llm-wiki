@@ -4,7 +4,7 @@ title: "UAX #60 Data for East Asian Scripts"
 description: "Unicode 18.0 で新設された UAX #60 と Jurchen / Nüshu / Seal / Tangut data files。"
 slug: uax60-large-east-asian-scripts
 bodies: [UTC, WG2]
-documents: [utc-l2-26-095, utc-l2-26-099, utc-l2-26-102, utc-l2-26-108, utc-l2-26-218, pri-520, pri-549, wg2-n5209, wg2-n5344r2, utc-l2-26-238]
+documents: [utc-l2-26-095, utc-l2-26-099, utc-l2-26-102, utc-l2-26-108, utc-l2-26-218, pri-520, pri-549, wg2-n5209, wg2-n5344r2, utc-l2-26-238, utc-l2-26-232]
 topics: [unicode-18-change-sources, unicode-properties-and-algorithms, small-seal-script]
 status: released
 tags: [uax60, east-asian-scripts, data-files, small-seal, unicode-18]
@@ -65,7 +65,7 @@ Jurchen と Tangut は radical-stroke / numeric value を持ち、Jurchen と N�
 
 ## Unicode 19.0 の変更案
 
-[L2/26-238](../documents/utc-l2-26-238.md) §1〜2 / §9 は kJURC_Src syntax・誤記と provisional kSEAL_AdditionalSrc を扱う。Revision 3 の公開済み仕様と、19.0向けの新たな勧告を分ける。
+[L2/26-238](../documents/utc-l2-26-238.md) §1〜2 / §9 は kJURC_Src syntax・誤記と provisional kSEAL_AdditionalSrc を扱う。[UTC \#189 議事録草案](../documents/utc-l2-26-232.md) の189-C2とC6が Unicode 19.0向けの構文変更と provisional property を承認し、189-A2〜A3が `kJURC_Src` の UAX \#60 草案と PRI を準備するよう指示した。
 
 ## 関連文書
 

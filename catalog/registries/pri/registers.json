@@ -1,13 +1,13 @@
 {
   "derived_document_count": 0,
-  "document_count": 560,
+  "document_count": 562,
   "last_sync_latest_only": true,
-  "last_sync_register_document_count": 385,
+  "last_sync_register_document_count": 387,
   "latest_only": false,
   "name": "Unicode Public Review Issues",
   "registers": [
     {
-      "document_count": 7,
+      "document_count": 9,
       "url": "https://www.unicode.org/review/"
     },
     {

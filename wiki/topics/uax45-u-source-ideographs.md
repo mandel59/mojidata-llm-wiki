@@ -5,10 +5,10 @@ description: "UAX #45 の U-source database、USourceData.txt、kIRG_USource、F
 slug: uax45-u-source-ideographs
 aliases: [U-Source, U-source, USourceData, kIRG_USource]
 bodies: [UTC, IRG, WG2]
-documents: [utc-l2-07-159, utc-l2-07-160, utc-l2-08-284, utc-l2-10-198, irg-n1534, irg-n1535, utc-l2-11-439, irg-n2369r, irg-n2439, irg-n2511, utc-l2-22-185, utc-l2-24-012, utc-l2-24-067, utc-l2-24-165, utc-l2-25-053, utc-l2-25-199, utc-l2-25-221, utc-l2-26-043, utc-l2-26-044, utc-l2-26-057, utc-l2-26-064, utc-l2-26-071, utc-l2-26-072, utc-l2-26-080, utc-l2-26-083, utc-l2-26-085, utc-l2-26-099, utc-l2-26-147, pri-559, utc-l2-26-265, utc-l2-26-238, utc-l2-26-274]
+documents: [utc-l2-07-159, utc-l2-07-160, utc-l2-08-284, utc-l2-10-198, irg-n1534, irg-n1535, utc-l2-11-439, irg-n2369r, irg-n2439, irg-n2511, utc-l2-22-185, utc-l2-24-012, utc-l2-24-067, utc-l2-24-165, utc-l2-25-053, utc-l2-25-199, utc-l2-25-221, utc-l2-26-043, utc-l2-26-044, utc-l2-26-057, utc-l2-26-064, utc-l2-26-071, utc-l2-26-072, utc-l2-26-080, utc-l2-26-083, utc-l2-26-085, utc-l2-26-099, utc-l2-26-147, pri-559, utc-l2-26-265, utc-l2-26-238, utc-l2-26-274, utc-l2-26-232]
 topics: [unihan-database-maintenance, cjk-horizontal-extensions, irg-source-data-and-representative-glyphs, irg-indexing-rules, japanese-place-name-ideographs, japanese-historical-ideographs, cjk-abbreviated-and-simplified-ideographs]
 people: [utc, irg, wg2, john-h-jenkins, richard-cook, ken-lunde, uk]
-events: [utc-187-uax45-futurews-additions]
+events: [utc-187-uax45-futurews-additions, utc-189-cjk-horizontal-extensions]
 status: active
 tags: [uax45, u-source, futurews, cjk, source-data, horizontal-extension]
 timestamp: "2026-07-08T00:00:00+09:00"
@@ -113,6 +113,8 @@ UTC \#187 では `L2/26-044` が受理された。`L2/25-053` と `L2/25-221` �
 ## Unicode 19.0 Proposed Update
 
 [L2/26-265](../documents/utc-l2-26-265.md) は Revision 35 の snapshot。CmptB status、UNKN source tag、空field と residual strokes を整理する。[CJK & Unihan 勧告](../documents/utc-l2-26-238.md) の U-source extension / reference corrections と併読する。
+
+74文字案の承認は [UTC の horizontal extensions 採択](../events/utc-189-cjk-horizontal-extensions.md) へ。2026-11-10提出の66文字案は [IRG \#68 agenda](../documents/irg-n2982.md) で追う。
 
 ## 関連文書
 

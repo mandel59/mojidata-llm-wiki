@@ -4,7 +4,7 @@ title: T-source Representative Glyph Issues
 description: "IRG N2860 / N2861 / N2927R による T-source representative glyph と source mapping correction の整理。"
 slug: t-source-representative-glyph-issues
 bodies: [IRG, UTC, WG2]
-documents: [irg-n2860, irg-n2861, irg-n2927r, irg-n2909, irg-n2911, irg-n2974, irg-n2975, utc-l2-26-099, wg2-n5354, irg-n2939r, irg-n2972, irg-n2972r, irg-n3009, irg-n2982, irg-n2946]
+documents: [irg-n2860, irg-n2861, irg-n2927r, irg-n2909, irg-n2911, irg-n2974, irg-n2975, utc-l2-26-099, wg2-n5354, irg-n2939r, irg-n2972, irg-n2972r, irg-n3009, irg-n2982, irg-n2946, irg-n3009r, utc-l2-26-232]
 topics: [irg-source-data-and-representative-glyphs, unihan-database-maintenance, unicode-18-change-sources]
 people: [ma-shijie, tca, irg, lin-anning]
 meetings: [irg-meeting-66, utc-meeting-187, wg2-meeting-73, irg-meeting-67, irg-meeting-68]
@@ -35,6 +35,7 @@ T-source representative glyph issues は、TCA が担当する T-source code cha
 | 2026-09-24 | IRG | [IRG N2974](../documents/irg-n2974.md) | Roy Wang が U+3097C の T-source glyph を ⿱敉目 に変更するよう提案した。 |
 | 2026-09-29 | IRG | [IRG N2975](../documents/irg-n2975.md) | TCA が提案に同意し、更新 glyph を含む font を IRG と WG2 に提出した。TCA の同意・font 提出と group の正式な disposition は区別する。 |
 | 2026-11-02 | IRG | [IRG N3009](../documents/irg-n3009.md) | Lin AnningがU+31D74 / U+28DB3のglyph修正をTCAへ求める。 |
+| 2026-11-15 | IRG | [IRG N3009R](../documents/irg-n3009.md) | 原拓本を加え、T-source glyph の比較対象を5文字追加。 |
 
 ## 主な論点
 
@@ -56,9 +57,11 @@ U+2976E と U+20885 は [IRG N2861](../documents/irg-n2861.md) では pending �
 
 [IRG N2946](../documents/irg-n2946.md) M67.16がU+3097C変更への受入勧告を記録する。次回agenda [N2982](../documents/irg-n2982.md) §4.11はUnicode 19.0 Alpha Reviewへの反映を見込む。
 
+[UTC \#189 議事録草案](../documents/utc-l2-26-232.md) の189-C15は U+3097C の T-source glyph 変更を Unicode 19.0向けに承認した。
+
 ### 2026年11月のT-source修正案
 
-[IRG N3009](../documents/irg-n3009.md) はU+31D74 / T13-3A24とU+28DB3 / T4-6472を対象とする。原資料とglyph・stroke metadataの対応は同文書の要約へ。[N2982](../documents/irg-n2982.md) §9.1に掲載されている。
+[IRG N3009R](../documents/irg-n3009.md) は、初版の U+31D74 / T13-3A24 と U+28DB3 / T4-6472 に関する検討を広げた。字形と stroke metadata の比較は同文書へ。[N2982](../documents/irg-n2982.md) §9.1 が改訂版を掲載する。
 
 ### Horizontal extension の glyph 確認
 
@@ -66,7 +69,7 @@ U+2976E と U+20885 は [IRG N2861](../documents/irg-n2861.md) では pending �
 
 ## 関連文書
 
-- [IRG N3009](../documents/irg-n3009.md) - Lin AnningのT-source修正案。
+- [IRG N3009 / N3009R](../documents/irg-n3009.md) - Lin Anning の T-source 修正案。
 
 - [IRG N2972R](../documents/irg-n2972r.md) - TCA が Extension B の700字に対する T-source horizontal extension proposal を改訂する。
 
@@ -91,8 +94,8 @@ U+2976E と U+20885 は [IRG N2861](../documents/irg-n2861.md) では pending �
 
 ## 出典
 
-- `irg-n3009` - <https://www.unicode.org/irg/docs/n3009-TSourceGlyphIssues.pdf>（registry date: 2026-11-02。N2982 §9.1の公開リンク）
-- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date・Last Update: 2026-11-10）
+- `irg-n3009r` - <https://www.unicode.org/irg/docs/n3009r-TSourceGlyphIssues.pdf>（registry date: 2026-11-15）
+- `irg-n2982` - <https://www.unicode.org/irg/docs/n2982-ScheduleAgenda.html>（registry date: 2026-11-10、Last Update: 2026-11-24）
 - `irg-n2946` - <https://www.unicode.org/irg/docs/n2946-Recommendations.pdf>（registry date: 2026-10-15）
 
 - `irg-n2860` - <https://www.unicode.org/irg/docs/n2860-TSourceGlyphIssues.pdf>

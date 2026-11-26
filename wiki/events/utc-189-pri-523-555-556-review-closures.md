@@ -6,11 +6,12 @@ slug: utc-189-pri-523-555-556-review-closures
 date: 2026-10-05
 bodies: [UTC]
 status: closed
-documents: [pri-523, pri-555, pri-556, pri-561, utc-l2-26-226]
+documents: [pri-523, pri-555, pri-556, pri-561, utc-l2-26-226, utc-l2-26-232]
 topics: [unicode-set-notation, unicode-properties-and-algorithms, unicode-release-coordination-and-publication]
 meetings: [utc-meeting-189]
 tags: [event, pri, review-closed, uts61, feedback]
 timestamp: "2026-11-03T00:00:00+09:00"
+events: [utc-189-finite-automata-approval, utc-189-uts61-publication-approval]
 ---
 
 # UTC \#189向けPRI \#523・\#555・\#556のreview終了
@@ -32,6 +33,8 @@ closing dateを2026-10-05とするPRI \#523・\#555・\#556がreviewを終了し
 | [PRI \#556](../documents/pri-556.md) | UTC \#189向け受付を終了し、UTC \#190向け受付への移行を告知。 |
 
 PRI \#523の公開予定、PRI \#555の受付終了、PRI \#556のfeedback受付の切替は、いずれも個別のUTC採択結果とは分ける。
+
+会合での後続決定は [finite automata の採択](utc-189-finite-automata-approval.md) と [UTS \#61 の公開承認](utc-189-uts61-publication-approval.md) に記録する。
 
 ## 影響範囲
 

@@ -5,13 +5,13 @@ description: Soninke 用 N'ti / Nti script の Unicode encoding proposal chain �
 slug: nti-script
 aliases: [N’ti, N'ti, Nti]
 bodies: [UTC]
-documents: [utc-l2-23-203, utc-l2-26-028r, utc-l2-26-087, utc-l2-26-100, utc-l2-26-137, utc-l2-26-239]
+documents: [utc-l2-23-203, utc-l2-26-028r, utc-l2-26-087, utc-l2-26-100, utc-l2-26-137, utc-l2-26-239, utc-l2-26-232]
 topics: [script-encoding-pipeline, unicode-properties-and-algorithms]
-status: proposed
+status: provisional
 tags: [script, proposal, nti, soninke, joining-type]
 timestamp: "2026-07-09T00:00:00+09:00"
 meetings: [utc-meeting-189]
-events: [sew-189-script-provisional-assignment-recommendations]
+events: [sew-189-script-provisional-assignment-recommendations, utc-189-script-provisional-assignments]
 ---
 
 # N'ti Script
@@ -21,8 +21,6 @@ events: [sew-189-script-provisional-assignment-recommendations]
 N'ti / Nti は Soninke 用の left-to-right joining alphabet を Unicode に追加する proposal chain である。2023 年の African scripts usage survey で unencoded script として記録され、2026 年に preliminary proposal `L2/26-028R`、revised proposal `L2/26-087` が提出された。
 
 この topic の中心論点は、community usage evidence と repertoire だけでなく、word 内で letters が join / fuse する LTR script を Unicode の `Joining_Type` と shaping model へどう接続するかである。
-
-<!-- editorial: 2026-07-09 時点の local catalog では、採択決定は未確認である。 -->
 
 ## 経緯
 
@@ -54,9 +52,9 @@ N'ti は left-to-right に書くが、word 内の letters は baseline で join 
 
 `L2/26-137` は N'ti / Ndiko Jonam のような LTR joining scripts に対し、visually right-joining characters を `Joining_Type=L` とする既存 Phags-pa practice を維持するか、視覚方向どおり `R` とするかを比較する。これは N'ti だけの採否ではなく、future script encoding の property model を決める論点である。
 
-## UTC \#189 への勧告
+## UTC \#189 の暫定割当
 
-UTC \#188 からの legal clearance 確認を経た SEW の47文字の provisional assignment 勧告は [canonical event](../events/sew-189-script-provisional-assignment-recommendations.md) へ。2026-10-25 時点では UTC の採択前である。
+UTC \#188 からの legal clearance 確認を経た SEW の47文字の provisional assignment 勧告は [canonical event](../events/sew-189-script-provisional-assignment-recommendations.md) へ。[UTC の決定](../events/utc-189-script-provisional-assignments.md) の189-C35で47文字を暫定割当した。議事録は LTR joining と nonspacing marks の Bidi_Class に追加検討が必要と記録する。
 
 ## 関連文書
 

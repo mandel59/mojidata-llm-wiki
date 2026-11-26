@@ -4,7 +4,7 @@ title: Small Seal Script
 description: Shuowen Jiezi に基づく小篆を UCS / Unicode に独立 script として符号化する議論。
 slug: small-seal-script
 bodies: [UTC, WG2]
-documents: [utc-l2-22-279, utc-l2-25-049, utc-l2-25-111, utc-l2-26-102, utc-l2-26-151, utc-l2-26-160r, utc-l2-26-215, utc-l2-26-218, wg2-n4634, wg2-n4688, wg2-n4716, wg2-n5089, wg2-n5105, wg2-n5108, wg2-n5209, wg2-n5211, wg2-n5230, wg2-n5294r3, wg2-n5306, wg2-n5307r, wg2-n5312, wg2-n5313r, wg2-n5317r3, wg2-n5318r, wg2-n5327, wg2-n5337, wg2-n5341, wg2-n5344r2, wg2-n5346, wg2-n5348r, wg2-n5354, wg2-n5355, wg2-n5360r, wg2-n5369, pri-520, utc-l2-26-238]
+documents: [utc-l2-22-279, utc-l2-25-049, utc-l2-25-111, utc-l2-26-102, utc-l2-26-151, utc-l2-26-160r, utc-l2-26-215, utc-l2-26-218, wg2-n4634, wg2-n4688, wg2-n4716, wg2-n5089, wg2-n5105, wg2-n5108, wg2-n5209, wg2-n5211, wg2-n5230, wg2-n5294r3, wg2-n5306, wg2-n5307r, wg2-n5312, wg2-n5313r, wg2-n5317r3, wg2-n5318r, wg2-n5327, wg2-n5337, wg2-n5341, wg2-n5344r2, wg2-n5346, wg2-n5348r, wg2-n5354, wg2-n5355, wg2-n5360r, wg2-n5369, pri-520, utc-l2-26-238, utc-l2-26-232]
 status: encoded-unicode-18
 tags: [script, seal, cjk, ideographic]
 timestamp: "2026-10-11T00:00:00+09:00"
@@ -99,7 +99,7 @@ Unicode 18.0.0 公開後の [L2/26-218](../documents/utc-l2-26-218.md) は、重
 
 ## 追加 source references の勧告段階
 
-[CJK & Unihan 勧告](../documents/utc-l2-26-238.md) §9 は kSEAL_AdditionalSrc の追加を支持し、SealSources / UAX \#60 / UAX \#42 の更新を勧告する。重複glyphの追加出典を provisional data として扱う案であり、2026-10-25時点では UTC 採択前。
+[CJK & Unihan 勧告](../documents/utc-l2-26-238.md) §9 は kSEAL_AdditionalSrc の追加を支持し、SealSources / UAX \#60 / UAX \#42 の更新を勧告する。[UTC \#189 議事録草案](../documents/utc-l2-26-232.md) の189-C6が、重複 glyph の追加出典を収める provisional property として承認した。
 
 ## 関連文書
 

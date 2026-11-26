@@ -4,13 +4,13 @@ title: Emoji Repertoire Proposals
 description: Emoji 18.0 / 19.0 に向けた個別 emoji proposal、ESR short list、final candidate name の整理。
 slug: emoji-repertoire-proposals
 bodies: [UTC]
-documents: [utc-l2-25-230r, utc-l2-25-252, utc-l2-25-253, utc-l2-25-254, utc-l2-25-255, utc-l2-25-256, utc-l2-25-257, utc-l2-25-258, utc-l2-25-259, utc-l2-26-008r, utc-l2-26-048, utc-l2-26-098, utc-l2-26-104, utc-l2-26-156r, utc-l2-26-237]
+documents: [utc-l2-25-230r, utc-l2-25-252, utc-l2-25-253, utc-l2-25-254, utc-l2-25-255, utc-l2-25-256, utc-l2-25-257, utc-l2-25-258, utc-l2-25-259, utc-l2-26-008r, utc-l2-26-048, utc-l2-26-098, utc-l2-26-104, utc-l2-26-156r, utc-l2-26-237, utc-l2-26-232]
 topics: [emoji-interoperability-and-intake, unicode-18-change-sources, unicode-release-coordination-and-publication, unicode-properties-and-algorithms]
 status: active
 tags: [emoji, repertoire, proposal, unicode-18, esr]
 timestamp: "2026-11-03T00:00:00+09:00"
 meetings: [utc-meeting-189]
-events: [esr-189-four-characters-directional-zwj-recommendations]
+events: [esr-189-four-characters-directional-zwj-recommendations, utc-189-emoji-19-repertoire]
 ---
 
 # Emoji Repertoire Proposals
@@ -68,6 +68,8 @@ Final character name が決まっても、user-facing search は CLDR short name
 ## Unicode 19.0向けの改訂勧告
 
 [ESRの改訂勧告 event](../events/esr-189-four-characters-directional-zwj-recommendations.md) へ。repertoireを読む際は、5 emoji候補と新規コードポイント4文字を分け、EYES LOOKING RIGHTがdirectional ZWJ sequence案へ変わった点を押さえる。各proposalとコード位置案は [report](../documents/utc-l2-26-237.md) に集約する。
+
+Unicode 19.0 向けの会合決定は [UTC の emoji 採択](../events/utc-189-emoji-19-repertoire.md) を参照。
 
 ## 関連文書
 
